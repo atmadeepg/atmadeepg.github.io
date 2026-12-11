@@ -5,7 +5,7 @@
     "image": "",
     "email": "atmadeep.ghoshal@kcl.ac.uk",
     "phone": "",
-    "summary": "PhD Researcher at the Civic and Responsible AI Lab, King's College London, working on responsible AI for robotics and large language models in non-WEIRD and Global South contexts.",
+    "summary": "PhD student at the Civic and Responsible AI Lab, King's College London, working on AI safety and responsible AI for robotics and large language models, with a focus on communities underrepresented in mainstream AI development. Co-founder of Acorda Labs, where I led research on adversarial self discovery.",
     "location": {
       "city": "London",
       "countryCode": "GB",
@@ -24,7 +24,10 @@
       "endDate": "",
       "highlights": [
         "Advisors: Dr. Martim Brandão, Dr. Ruba Abu-Salma and Dr. Sanjay Modgil",
-        "Fully funded NMES Faculty International PhD Studentship"
+        "Thesis on responsible AI and robotics for the Global South, with India as the representative case",
+        "Proposed postcolonial ethical principles for intelligent robotic systems (AIES 2025) and studied how Indian AI and robotics practitioners engage with responsible AI and roboethics frameworks (AIES 2026, HRI 2027)",
+        "Developed an analytical framework for participatory ML to embed the organic representation of underprivileged populations in AI alignment and governance (NeurIPS 2026)",
+        "Developing an India specific household harm benchmark for LLM controlled robots from participatory workshops, using persona vector steering to generate safety data and evaluate jailbreak attacks on language instructed robots"
       ]
     },
     {
@@ -35,10 +38,7 @@
       "startDate": "2020-01-01",
       "endDate": "2022-01-01",
       "score": "9.94/10",
-      "highlights": [
-        "Advisor: Prof. Amites Mukhopadhyay",
-        "University Gold Medal for standing first class first"
-      ]
+      "highlights": ["Advisor: Prof. Amites Mukhopadhyay", "University Gold Medal for standing first class first"]
     },
     {
       "institution": "Jadavpur University",
@@ -48,41 +48,44 @@
       "startDate": "2017-01-01",
       "endDate": "2020-01-01",
       "score": "9.83/10",
-      "highlights": [
-        "University Gold Medal for standing first class first"
-      ]
+      "highlights": ["University Gold Medal for standing first class first"]
     }
   ],
   "work": [
     {
-      "name": "Ataraxia Research",
-      "position": "Co-founder and CEO",
-      "startDate": "2024-01-01",
+      "name": "Acorda Labs",
+      "position": "Co-Founder; CEO until December 2026",
+      "url": "https://acordalabs.com",
+      "startDate": "2025-06-01",
       "endDate": "",
-      "summary": "Building domain-specific harm taxonomies and preference alignment pipelines for regulated industries, with a focus on the Indian sociotechnical context."
-    },
-    {
-      "name": "King's College London",
-      "position": "Graduate Research Assistant",
-      "startDate": "2025-05-01",
-      "endDate": "",
-      "summary": "UK AISI funded project on human-AI collaboration frameworks for autonomous underwater robots.",
+      "summary": "Led adversarial self discovery, a research programme that finds a model's vulnerabilities from its own internal representations.",
       "highlights": [
-        "Interviewed professionals from UK Army, UK Navy and private bodies on maritime AI autonomy",
-        "Conducted quantitative user studies on AI-enabled systems in the maritime sector",
-        "Designed and evaluated experiments on human-AI complementarity in maritime operations"
+        "Secured a $30,000 research grant from SAIF, led by Geoff Ralston, as a named principal researcher on constitutional post-training and adversarial self discovery",
+        "Developed methods that derive persona vectors from within a model's layers to locate vulnerability coordinates, and combined them across layers into attack geometries and multi layer attack tensors",
+        "Built an end-to-end persona vector pipeline spanning topic clustering, activation steering, deliberation with Schulze voting and DPO fine-tuning with QLoRA"
       ]
     },
     {
       "name": "King's College London",
-      "position": "Graduate Research Assistant",
-      "startDate": "2025-02-01",
-      "endDate": "2025-08-01",
-      "summary": "Contributed to a machine learning system to assess risks of emerging AI technologies using patent data from Lens.org.",
+      "position": "Graduate Research Assistant, Maritime AI Autonomy (UK AISI funded)",
+      "startDate": "2025-05-01",
+      "endDate": "",
+      "summary": "Advisors Dr. Martim Brandão and Dr. Caitlin Bentley.",
       "highlights": [
-        "Developed search strings and annotation protocols for security-related AI patents under EU AI Act taxonomies",
-        "Annotated 250+ patents for automated risk assessment training datasets",
-        "Conducted statistical analysis of patent data across risk categories"
+        "Contributed to a Human-AI collaboration framework for autonomous underwater robots, leading to a first author paper at FAccT 2026",
+        "Interviewed professionals from the UK Army, UK Navy and private organisations on remote operators' views of maritime AI autonomy",
+        "Designed and evaluated an experiment measuring Human-AI complementarity in AI assisted maritime operations"
+      ]
+    },
+    {
+      "name": "King's College London",
+      "position": "Graduate Research Assistant, AI Security Risk Assessment",
+      "startDate": "2025-02-01",
+      "endDate": "2025-08-31",
+      "summary": "Advisors Dr. Martim Brandão, Prof. Claudia Aradau and Dr. John Liddicoat.",
+      "highlights": [
+        "Helped develop a machine learning system that assesses security risks of emerging AI technologies from public patent data",
+        "Designed annotation protocols using risk taxonomies adapted from the EU AI Act and annotated 250+ patents"
       ]
     },
     {
@@ -139,32 +142,31 @@
   ],
   "skills": [
     {
-      "name": "Programming Languages",
+      "name": "AI Safety Methods",
+      "icon": "fa-solid fa-shield-halved",
+      "keywords": [
+        "Adversarial robustness",
+        "Adversarial self discovery",
+        "Red teaming",
+        "Jailbreak evaluation",
+        "Activation steering (CAA)",
+        "Persona vectors"
+      ]
+    },
+    {
+      "name": "LLM Engineering",
+      "icon": "fa-solid fa-microchip",
+      "keywords": ["SFT", "DPO", "LoRA and QLoRA", "Preference data generation", "Evaluation design"]
+    },
+    {
+      "name": "Languages and Libraries",
       "icon": "fa-solid fa-code",
-      "keywords": ["Python"]
+      "keywords": ["Python", "R", "PyTorch", "Hugging Face Transformers", "vLLM", "BERTopic", "NumPy", "Pandas"]
     },
     {
-      "name": "Qualitative Research Methods",
+      "name": "Research Methods",
       "icon": "fa-solid fa-magnifying-glass",
-      "keywords": [
-        "Ethnography",
-        "Participatory Design",
-        "Interviews",
-        "Survey",
-        "Horizon Scanning"
-      ]
-    },
-    {
-      "name": "Research Interests",
-      "icon": "fa-solid fa-robot",
-      "keywords": [
-        "Human Centred AI",
-        "AI Alignment",
-        "Participatory AI Design",
-        "LLM Evaluation in Global South",
-        "Constitutional AI",
-        "Red Teaming Automation"
-      ]
+      "keywords": ["User studies", "Interviews", "Surveys", "Ethnography", "Participatory design", "Horizon scanning", "NVivo"]
     }
   ],
   "languages": [
@@ -181,7 +183,50 @@
       "fluency": "Fluent"
     }
   ],
-  "publications": [],
+  "publications": [
+    {
+      "name": "Framework Awareness, Contextual Fit, and Intuitive Practice: Unpacking Responsible HRI in India",
+      "publisher": "ACM/IEEE International Conference on Human-Robot Interaction (HRI), to appear",
+      "releaseDate": "2027-03-01",
+      "url": ""
+    },
+    {
+      "name": "Before the Robots Arrive: Delivery Drivers' Expectations of Robotic Delivery in India and the UK",
+      "publisher": "ACM/IEEE International Conference on Human-Robot Interaction (HRI), to appear",
+      "releaseDate": "2027-03-01",
+      "url": ""
+    },
+    {
+      "name": "Participatory ML for Social Harm Evaluation Should be Constructed, Validated and Reasoned Through First-Person Accounts",
+      "publisher": "Advances in Neural Information Processing Systems (NeurIPS), Position Paper Track",
+      "releaseDate": "2026-12-01",
+      "url": "https://kclpure.kcl.ac.uk/portal/en/publications/participatory-ml-for-social-harm-evaluation-should-be-constructed/"
+    },
+    {
+      "name": "Position: Responsible AI for AI companions must actively combat violence toward intimate partners",
+      "publisher": "International Conference on Machine Learning (ICML), Spotlight",
+      "releaseDate": "2026-07-01",
+      "url": "https://openreview.net/forum?id=s6nxLbamu4"
+    },
+    {
+      "name": "Responsible AI as Hegemony: Epistemic Exclusion, Technosolutionist Conformity, and Performative Compliance Among AI Practitioners in India",
+      "publisher": "AAAI/ACM Conference on AI, Ethics, and Society (AIES)",
+      "releaseDate": "2026-10-01",
+      "url": "https://ojs.aaai.org/index.php/AIES/article/view/43205"
+    },
+    {
+      "name": "Uncovering Blindspots for Systemic Safety: Relational Accountability in Maritime Autonomous Systems",
+      "publisher": "ACM Conference on Fairness, Accountability, and Transparency (FAccT)",
+      "releaseDate": "2026-06-01",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3805689.3806753"
+    },
+    {
+      "name": "Embodied AI at the Margins: Postcolonial Ethics for Intelligent Robotic Systems",
+      "publisher": "AAAI/ACM Conference on AI, Ethics, and Society (AIES)",
+      "releaseDate": "2025-10-01",
+      "url": "https://ojs.aaai.org/index.php/AIES/article/view/36615"
+    }
+  ],
   "volunteer": [],
   "certificates": [],
   "interests": [],
