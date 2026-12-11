@@ -1,7 +1,7 @@
 ---
 layout: post
-date: 2026-04-09
+date: 2026-08-30
 inline: true
 ---
 
-I, along with a few colleagues, have received a grant from SAIF led by Geoff Ralston to work on democratizing constitutional AI. 
+I have received a grant from SAIF to start Acorda Labs with Jack Contro and Tom Clarke. SAIF is led by Geoff Ralston, former president of Y Combinator.
